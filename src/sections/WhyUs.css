@@ -1,0 +1,154 @@
+.whyus {
+  background: var(--bg-soft);
+}
+
+.whyus__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.whyus__heading {
+  font-size: clamp(24px, 2.8vw, 32px);
+  max-width: 480px;
+  margin: 14px 0 16px;
+}
+
+.whyus__sub {
+  color: var(--ink-soft);
+  max-width: 480px;
+  margin-bottom: 36px;
+}
+
+.whyus__perks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 24px;
+}
+
+.whyus__perk {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.whyus__perk svg {
+  color: var(--coral);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.whyus__perk h4 {
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+
+.whyus__perk p {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.whyus__chart {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+}
+
+.whyus__chart-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15.5px;
+  margin-bottom: 24px;
+}
+
+.whyus__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.whyus__bar-row {
+  display: grid;
+  grid-template-columns: 132px 1fr 44px;
+  align-items: center;
+  gap: 12px;
+}
+
+.whyus__bar-label {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.whyus__bar-track {
+  height: 10px;
+  background: var(--bg-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.whyus__bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ink-faint);
+}
+
+.whyus__bar-fill.is-highlight {
+  background: var(--coral);
+}
+
+.whyus__bar-value {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  text-align: right;
+}
+
+.whyus__chart-foot {
+  font-size: 12px;
+  color: var(--ink-faint);
+  margin-top: 22px;
+  border-top: 1px dashed var(--line);
+  padding-top: 14px;
+}
+
+.whyus__local {
+  margin-top: 22px;
+  padding: 22px 24px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-md);
+}
+
+.whyus__local h4 {
+  font-size: 14.5px;
+  margin-bottom: 10px;
+}
+
+.whyus__local li {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.whyus__local li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 1px;
+  background: var(--mint);
+}
+
+@media (max-width: 980px) {
+  .whyus__grid { grid-template-columns: 1fr; gap: 44px; }
+  .whyus__perks { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .whyus__bar-row { grid-template-columns: 100px 1fr 38px; }
+  .whyus__bar-label { font-size: 11.5px; }
+}
