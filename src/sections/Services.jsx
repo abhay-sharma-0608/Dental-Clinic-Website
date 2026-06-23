@@ -13,6 +13,8 @@ const SERVICES = [
     desc: 'Check-ups, cleaning, fillings and digital X-rays to keep small issues from becoming big ones.',
     from: 800,
     unit: 'visit',
+    img: 'https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Dentist performing a routine check-up',
   },
   {
     icon: ToothIcon,
@@ -20,6 +22,8 @@ const SERVICES = [
     desc: 'Titanium implants placed and restored by the same team, with a guided plan for multi-tooth cases.',
     from: 25000,
     unit: 'implant',
+    img: 'https://images.unsplash.com/photo-1588776814546-1ffbb26c46e2?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Dental implant procedure',
   },
   {
     icon: Sparkles,
@@ -27,6 +31,8 @@ const SERVICES = [
     desc: 'Porcelain veneers, bonding and contouring, planned with a digital preview before any prep work.',
     from: 15000,
     unit: 'tooth',
+    img: 'https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Beautiful smile after cosmetic treatment',
   },
   {
     icon: Activity,
@@ -34,6 +40,8 @@ const SERVICES = [
     desc: 'Single-visit endodontic treatment under rotary instrumentation, finished with a protective crown.',
     from: 3500,
     unit: 'tooth',
+    img: 'https://images.unsplash.com/photo-1629909615957-a7296dc1cd86?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Dentist performing root canal treatment',
   },
   {
     icon: Layers,
@@ -41,6 +49,8 @@ const SERVICES = [
     desc: 'A staged plan combining implants, crowns and bite correction for patients restoring an entire arch.',
     from: 180000,
     unit: 'arch',
+    img: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Full mouth rehabilitation result',
   },
   {
     icon: ToothIcon,
@@ -48,6 +58,8 @@ const SERVICES = [
     desc: 'Metal, ceramic or clear aligner systems tracked remotely once you are back home.',
     from: 35000,
     unit: 'full course',
+    img: 'https://images.unsplash.com/photo-1570612861542-284f4c12e75f?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Clear aligner orthodontic treatment',
   },
   {
     icon: Baby,
@@ -55,6 +67,8 @@ const SERVICES = [
     desc: 'A gentler chair, shorter visits and sealants built around a child\u2019s first decade of teeth.',
     from: 600,
     unit: 'visit',
+    img: 'https://images.unsplash.com/photo-1581278817591-f56f3f39ad50?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Child at pediatric dental appointment',
   },
   {
     icon: Sun,
@@ -62,6 +76,8 @@ const SERVICES = [
     desc: 'In-chair whitening with take-home trays for touch-ups once you\u2019re back in your own time zone.',
     from: 6000,
     unit: 'session',
+    img: 'https://images.unsplash.com/photo-1559591937-b5a7c7bcdb1b?w=600&q=80&auto=format&fit=crop',
+    imgAlt: 'Bright white smile after teeth whitening',
   },
 ];
 
@@ -89,8 +105,16 @@ export default function Services() {
             const Icon = s.icon;
             return (
               <Reveal as="article" className="service-card" delay={i * 40} key={s.title}>
-                <div className="service-card__icon">
-                  <Icon size={22} strokeWidth={1.6} />
+                <div className="service-card__img-wrap">
+                  <img
+                    src={s.img}
+                    alt={s.imgAlt}
+                    className="service-card__img"
+                    loading="lazy"
+                  />
+                  <div className="service-card__icon">
+                    <Icon size={22} strokeWidth={1.6} />
+                  </div>
                 </div>
                 <h3>{s.title}</h3>
                 <p>{s.desc}</p>
